@@ -1,26 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0B0D17;
+  --foreground: #FFFFFF;
+  
+  --color-dark-navy: #0B0D17;
+  --color-light-blue: #D0D6F9;
+  --color-white: #FFFFFF;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  
+  --color-navy: #0B0D17;
+  --color-blue-light: #D0D6F9;
+  
+  --font-bellefair: "Bellefair", serif;
+  --font-barlow-condensed: "Barlow Condensed", sans-serif;
+  --font-barlow: "Barlow", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-dark-navy);
+  color: var(--color-white);
+  font-family: var(--font-barlow);
+  overflow-x: hidden;
 }
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-bellefair);
+  text-transform: uppercase;
+}
+
+.nav-text {
+  font-family: var(--font-barlow-condensed);
+  letter-spacing: 2.7px;
+  text-transform: uppercase;
+}
+
+/* Background Utility Classes */
+.bg-home-mobile { background-image: url('/assets/home/background-home-mobile.jpg'); }
+@media (min-width: 768px) { .bg-home-tablet { background-image: url('/assets/home/background-home-tablet.jpg'); } }
+@media (min-width: 1024px) { .bg-home-desktop { background-image: url('/assets/home/background-home-desktop.jpg'); } }
+
+.bg-destination-mobile { background-image: url('/assets/destination/background-destination-mobile.jpg'); }
+@media (min-width: 768px) { .bg-destination-tablet { background-image: url('/assets/destination/background-destination-tablet.jpg'); } }
+@media (min-width: 1024px) { .bg-destination-desktop { background-image: url('/assets/destination/background-destination-desktop.jpg'); } }
+
+.bg-crew-mobile { background-image: url('/assets/crew/background-crew-mobile.jpg'); }
+@media (min-width: 768px) { .bg-crew-tablet { background-image: url('/assets/crew/background-crew-tablet.jpg'); } }
+@media (min-width: 1024px) { .bg-crew-desktop { background-image: url('/assets/crew/background-crew-desktop.jpg'); } }
+
+.bg-technology-mobile { background-image: url('/assets/technology/background-technology-mobile.jpg'); }
+@media (min-width: 768px) { .bg-technology-tablet { background-image: url('/assets/technology/background-technology-tablet.jpg'); } }
+@media (min-width: 1024px) { .bg-technology-desktop { background-image: url('/assets/technology/background-technology-desktop.jpg'); } }
